@@ -261,6 +261,7 @@ Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini de
 &emsp;&emsp;<br/>
 &emsp;&emsp;DR. H. SUSILO BAMBANG YUDHOYONO
 
+<br/>
 
 Diundangkan di Jakarta  
 pada tanggal 26 November 2008  
