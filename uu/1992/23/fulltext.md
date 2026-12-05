@@ -610,11 +610,13 @@ Agar setiap orang mengetahuinya memerintahkan pengundangan Undang-undang ini den
 
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Ditetapkan di Jakarta  
-&nbsp;&nbsp;&nbsp;&nbsp;pada tanggal 17 September 1992  
-&nbsp;&nbsp;&nbsp;&nbsp;PRESIDEN REPUBLIK INDONESIA.  
-&nbsp;&nbsp;&nbsp;&nbsp;ttd.  
-&nbsp;&nbsp;&nbsp;&nbsp;SOEHARTO
+&emsp;&emsp;Ditetapkan di Jakarta  
+&emsp;&emsp;pada tanggal 17 September 1992  
+&emsp;&emsp;PRESIDEN REPUBLIK INDONESIA.  
+&emsp;&emsp;<br/>
+&emsp;&emsp;ttd.  
+&emsp;&emsp;<br/>
+&emsp;&emsp;SOEHARTO
 
 <br/>
 
@@ -622,5 +624,7 @@ Diundangkan di Jakarta
 pada tanggal 17 September 1992  
 MENTERI/SEKRETARIS NEGARA  
 REPUBLIK INDONESIA  
+<br/>
 ttd.  
+<br/>
 MOERDIONO

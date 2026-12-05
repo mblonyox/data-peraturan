@@ -842,18 +842,22 @@ Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini de
 
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Disahkan di Jakarta  
-&nbsp;&nbsp;&nbsp;&nbsp;pada tanggal 18 Oktober 2019  
-&nbsp;&nbsp;&nbsp;&nbsp;PRESIDEN REPUBLIK INDONESIA,  
-&nbsp;&nbsp;&nbsp;&nbsp;ttd.  
-&nbsp;&nbsp;&nbsp;&nbsp;JOKO WIDODO
+&emsp;&emsp;Disahkan di Jakarta  
+&emsp;&emsp;pada tanggal 18 Oktober 2019  
+&emsp;&emsp;PRESIDEN REPUBLIK INDONESIA,  
+&emsp;&emsp;<br/>
+&emsp;&emsp;ttd.  
+&emsp;&emsp;<br/>
+&emsp;&emsp;JOKO WIDODO
 
 <br/>
 
 Diundangkan di Jakarta  
 pada tanggal 18 Oktober 2019  
 Plt. MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,  
+<br/>
 ttd.  
+<br/>
 TJAHJO KUMOLO
 
 <br/>

@@ -563,16 +563,20 @@ Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini de
 
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Disahkan di Jakarta  
-&nbsp;&nbsp;&nbsp;&nbsp;pada tanggal 22 Oktober 2002  
-&nbsp;&nbsp;&nbsp;&nbsp;PRESIDEN REPUBLIK INDONESIA,  
-&nbsp;&nbsp;&nbsp;&nbsp;ttd.  
-&nbsp;&nbsp;&nbsp;&nbsp;MEGAWATI SOEKARNOPUTRI
+&emsp;&emsp;Disahkan di Jakarta  
+&emsp;&emsp;pada tanggal 22 Oktober 2002  
+&emsp;&emsp;PRESIDEN REPUBLIK INDONESIA,  
+&emsp;&emsp;<br/>
+&emsp;&emsp;ttd.  
+&emsp;&emsp;<br/>
+&emsp;&emsp;MEGAWATI SOEKARNOPUTRI
 
 <br/>
 
 Diundangkan di Jakarta  
 pada tanggal 22 Oktober 2002  
 SEKRETARIS NEGARA REPUBLIK INDONESIA,  
+<br/>
 ttd.  
+<br/>
 BAMBANG KESOWO

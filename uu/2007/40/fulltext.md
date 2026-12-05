@@ -1235,11 +1235,13 @@ Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini de
 
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Ditetapkan di Jakarta  
-&nbsp;&nbsp;&nbsp;&nbsp;pada tanggal 16 Agustus 2007  
-&nbsp;&nbsp;&nbsp;&nbsp;PRESIDEN REPUBLIK INDONESIA,  
-&nbsp;&nbsp;&nbsp;&nbsp;ttd.  
-&nbsp;&nbsp;&nbsp;&nbsp;DR. H. SUSILO BAMBANG YUDHOYONO
+&emsp;&emsp;Ditetapkan di Jakarta  
+&emsp;&emsp;pada tanggal 16 Agustus 2007  
+&emsp;&emsp;PRESIDEN REPUBLIK INDONESIA,  
+&emsp;&emsp;<br/>
+&emsp;&emsp;ttd.  
+&emsp;&emsp;<br/>
+&emsp;&emsp;DR. H. SUSILO BAMBANG YUDHOYONO
 
 <br/>
 
@@ -1247,5 +1249,7 @@ Diundangkan di Jakarta
 pada tanggal 16 Agustus 2007  
 MENTERI HUKUM DAN HAK ASASI MANUSIA  
 REPUBLIK INDONESIA,  
+<br/>
 ttd.  
+<br/>
 ANDI MATTALATTA

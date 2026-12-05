@@ -173,11 +173,13 @@ Agar supaya setiap orang dapat mengetahuinya memerintahkan pengundangan Undang-u
 
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Disahkan di Jakarta  
-&nbsp;&nbsp;&nbsp;&nbsp;pada tanggal 31 Oktober 1964  
-&nbsp;&nbsp;&nbsp;&nbsp;PD. PRESIDEN REPUBLIK INDONESIA,  
-&nbsp;&nbsp;&nbsp;&nbsp;ttd  
-&nbsp;&nbsp;&nbsp;&nbsp;Dr. SUBANDRIO
+&emsp;&emsp;Disahkan di Jakarta  
+&emsp;&emsp;pada tanggal 31 Oktober 1964  
+&emsp;&emsp;PD. PRESIDEN REPUBLIK INDONESIA,  
+&emsp;&emsp;<br/>
+&emsp;&emsp;ttd.  
+&emsp;&emsp;<br/> 
+&emsp;&emsp;Dr. SUBANDRIO
 
 <br/>
 

@@ -1922,7 +1922,9 @@ Indonesia.
 Ditetapkan di Jakarta  
 pada tanggal 15 Januari 2026  
 PRESIDEN REPUBLIK INDONESIA,  
+<br/>
 ttd.  
+<br/>
 PRABOWO SUBIANTO
 
 <br/>
@@ -1931,7 +1933,9 @@ Diundangkan di Jakarta
 pada tanggal 15 Januari 2026  
 MENTERI SEKRETARIS NEGARA  
 REPUBLIK INDONESIA,  
+<br/>
 ttd.  
+<br/>
 PRASETYO HADI
 
 <br/>

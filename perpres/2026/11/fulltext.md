@@ -428,11 +428,13 @@ Indonesia.
 
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Ditetapkan di Jakarta  
-&nbsp;&nbsp;&nbsp;&nbsp;pada tanggal 11 Maret 2026  
-&nbsp;&nbsp;&nbsp;&nbsp;PRESIDEN REPUBLIK INDONESTA,  
-&nbsp;&nbsp;&nbsp;&nbsp;ttd.  
-&nbsp;&nbsp;&nbsp;&nbsp;PRABOWO SUBIANTO
+&emsp;&emsp;Ditetapkan di Jakarta  
+&emsp;&emsp;pada tanggal 11 Maret 2026  
+&emsp;&emsp;PRESIDEN REPUBLIK INDONESTA,  
+&emsp;&emsp;<br/>
+&emsp;&emsp;ttd.  
+&emsp;&emsp;<br/>
+&emsp;&emsp;PRABOWO SUBIANTO
 
 <br/>
 
@@ -440,7 +442,9 @@ Diundangkan di Jakarta
 pada tanggal 11 Maret 2026  
 MENTERI SEKRETARIS NEGARA  
 REPUBLIK INDONESIA,  
+<br/>
 ttd.  
+<br/>
 PRASETYO HADI
 
 <br/>

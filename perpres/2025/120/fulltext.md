@@ -468,11 +468,13 @@ dalam Lembaran Negara Republik Indonesia.
 
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Disahkan di Jakarta  
-&nbsp;&nbsp;&nbsp;&nbsp;pada tanggal 22 Desember 2025  
-&nbsp;&nbsp;&nbsp;&nbsp;PRESIDEN REPUBLIK INDONESIA,  
-&nbsp;&nbsp;&nbsp;&nbsp;ttd.  
-&nbsp;&nbsp;&nbsp;&nbsp;PRABOWO SUBIANTO  
+&emsp;&emsp;Disahkan di Jakarta  
+&emsp;&emsp;pada tanggal 22 Desember 2025  
+&emsp;&emsp;PRESIDEN REPUBLIK INDONESIA,  
+&emsp;&emsp;<br/>
+&emsp;&emsp;ttd.  
+&emsp;&emsp;<br/>
+&emsp;&emsp;PRABOWO SUBIANTO  
 
 <br/>
 
@@ -480,7 +482,9 @@ Diundangkan di Jakarta
 pada tanggal 22 Desember 2025  
 MENTERI SEKRETARIS NEGARA  
 REPUBLIK INDONESIA,  
+<br/>
 ttd.  
+<br/>
 PRASETYO HADI  
 
 <br/>

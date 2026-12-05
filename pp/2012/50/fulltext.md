@@ -272,11 +272,13 @@ Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah
 
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Ditetapkan di Jakarta  
-&nbsp;&nbsp;&nbsp;&nbsp;pada tanggal 12 April 2012  
-&nbsp;&nbsp;&nbsp;&nbsp;PRESIDEN REPUBLIK INDONESIA,  
-&nbsp;&nbsp;&nbsp;&nbsp;ttd.  
-&nbsp;&nbsp;&nbsp;&nbsp;DR. H. SUSILO BAMBANG YUDHOYONO
+&emsp;&emsp;Ditetapkan di Jakarta  
+&emsp;&emsp;pada tanggal 12 April 2012  
+&emsp;&emsp;PRESIDEN REPUBLIK INDONESIA,  
+&emsp;&emsp;<br/>
+&emsp;&emsp;ttd.  
+&emsp;&emsp;<br/>
+&emsp;&emsp;DR. H. SUSILO BAMBANG YUDHOYONO
 
 <br/>
 
@@ -284,7 +286,9 @@ Diundangkan di Jakarta
 Pada tanggal 12 April 2012  
 MENTERI HUKUM DAN HAK ASASI MANUSIA  
 REPUBLIK INDONESIA,  
+<br/>
 ttd.  
+<br/>
 AMIR SYAMSUDIN
 
 <br/>

@@ -544,18 +544,22 @@ Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-undang ini de
 
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Disahkan di Jakarta  
-&nbsp;&nbsp;&nbsp;&nbsp;pada tanggal 20 April 1999  
-&nbsp;&nbsp;&nbsp;&nbsp;PRESIDEN REPUBLIK INDONESIA,  
-&nbsp;&nbsp;&nbsp;&nbsp;ttd.  
-&nbsp;&nbsp;&nbsp;&nbsp;BACHARUDDIN JUSUF HABIBIE
+&emsp;&emsp;Disahkan di Jakarta  
+&emsp;&emsp;pada tanggal 20 April 1999  
+&emsp;&emsp;PRESIDEN REPUBLIK INDONESIA,  
+&emsp;&emsp;<br/>
+&emsp;&emsp;ttd.  
+&emsp;&emsp;<br/>
+&emsp;&emsp;BACHARUDDIN JUSUF HABIBIE
 
 <br/>
 
 Diundangkan di Jakarta  
 pada tanggal 20 April 1999  
 MENTERI NEGARA SEKRETARIS NEGARA REPUBLIK INDONESIA,  
+<br/>
 ttd.  
+<br/>
 AKBAR TANDJUNG
 
 <br/>

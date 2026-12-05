@@ -5891,7 +5891,9 @@ Agar setiap orang mengetahuinya, memerintahkan pengundangan Peraturan Pemerintah
 Ditetapkan di Jakarta  
 pada tanggal 2 Februari 2021  
 PRESIDEN REPUBLIK INDONESIA  
+<br/>
 ttd.  
+<br/>
 JOKO WIDODO
 
 <br/>
@@ -5899,7 +5901,9 @@ JOKO WIDODO
 Diundangkan di Jakarta  
 pada tanggal 2 Februari 2021  
 MENTERI HUKUM DAN HAK ASASI MANUSIA REPUBLIK INDONESIA,  
+<br/>
 ttd.  
+<br/>
 YASONNA H. LAOLY
 
 <br/>

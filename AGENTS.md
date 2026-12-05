@@ -257,13 +257,15 @@ Bagian penutup memiliki struktur baku yang memuat perintah pengundangan, penetap
    `Agar setiap orang mengetahuinya, memerintahkan pengundangan [Jenis Peraturan] ini dengan penempatannya dalam Lembaran Negara Republik Indonesia.`
 2. **Pemisah Blok:** Gunakan tag `<br/>` dengan baris kosong sebelum dan sesudahnya.
 3. **Blok Pengesahan / Penetapan (Sisi Kanan / Indentasi):**
-   - Tiap baris diawali dengan 4 entitas spasi HTML: `&nbsp;&nbsp;&nbsp;&nbsp;`
+   - Tiap baris diawali dengan 2 entitas spasi HTML: `&emsp;&emsp;`
    - Tiap baris diakhiri dengan **2 spasi markdown newline** (`  `).
    - Memuat tempat & tanggal penetapan, jabatan, tanda tangan (`ttd.`), dan nama pejabat.
+   - Kolom tanda tangan sebanyak 3 spasi sehingga ditambahkan line break (`<br/>`) sebelum dan sesudah (`ttd.`).
 4. **Blok Pengundangan (Sisi Kiri):**
-   - Tanpa `&nbsp;`.
+   - Tanpa `&emsp;`.
    - Tiap baris diakhiri dengan 2 spasi markdown newline (`  `).
    - Memuat tempat & tanggal pengundangan, menteri/pejabat pengundang, `ttd.`, dan nama pejabat.
+   - Kolom tanda tangan sebanyak 3 spasi sehingga ditambahkan line break (`<br/>`) sebelum dan sesudah (`ttd.`).
 5. **Blok Lembaran Negara:**
    - Ditulis huruf kapital penuh: `LEMBARAN NEGARA REPUBLIK INDONESIA TAHUN ... NOMOR ...`
    - Jika ada tambahan lembaran negara: `TAMBAHAN LEMBARAN NEGARA REPUBLIK INDONESIA NOMOR ...`
@@ -274,11 +276,13 @@ Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini de
 
 <br/>
 
-&nbsp;&nbsp;&nbsp;&nbsp;Disahkan di Jakarta  
-&nbsp;&nbsp;&nbsp;&nbsp;pada tanggal 2 Januari 2024  
-&nbsp;&nbsp;&nbsp;&nbsp;PRESIDEN REPUBLIK INDONESIA,  
-&nbsp;&nbsp;&nbsp;&nbsp;ttd.  
-&nbsp;&nbsp;&nbsp;&nbsp;JOKO WIDODO
+&emsp;&emsp;Disahkan di Jakarta  
+&emsp;&emsp;pada tanggal 2 Januari 2024  
+&emsp;&emsp;PRESIDEN REPUBLIK INDONESIA,  
+&emsp;&emsp;<br/>
+&emsp;&emsp;ttd.  
+&emsp;&emsp;<br/>
+&emsp;&emsp;JOKO WIDODO
 
 <br/>
 
@@ -286,7 +290,9 @@ Diundangkan di Jakarta
 pada tanggal 2 Januari 2024  
 MENTERI SEKRETARIS NEGARA  
 REPUBLIK INDONESIA,  
+<br/>
 ttd.  
+<br/>
 PRATIKNO
 
 <br/>
@@ -366,6 +372,6 @@ Sebelum menandai pekerjaan pembersihan dokumen selesai, lakukan validasi berikut
 - [ ] **Indentasi:** Apakah butir huruf berindentasi 2 spasi dan butir angka berindentasi 4 spasi?
 - [ ] **Artefak OCR:** Apakah semua nomor halaman (`- 2 -`), kode `SK No...`, running text, dan stempel salinan sudah dibersihkan?
 - [ ] **Typo Angka:** Apakah semua angka tahun dan nomor (misal `2OO8` -> `2008`) sudah dikoreksi?
-- [ ] **Penutup:** Apakah penutup menggunakan `<br/>`, `&nbsp;&nbsp;&nbsp;&nbsp;` pada penetapan, dan 2 spasi baris baru pada pengundangan?
+- [ ] **Penutup:** Apakah penutup menggunakan `<br/>`, `&emsp;&emsp;` pada penetapan, dan 2 spasi baris baru pada pengundangan?
 - [ ] **Penjelasan & Lampiran:** Jika terdapat naskah Penjelasan atau Lampiran, apakah seluruhnya sudah dibungkus dalam komentar HTML (`<!-- ... -->`)?
 - [ ] **Whitespace:** Tidak ada baris kosong berulang (double/triple empty lines).
