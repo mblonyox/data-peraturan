@@ -846,7 +846,7 @@ Agar setiap orang mengetahuinya, memerintahkan pengundangan Undang-Undang ini de
 
 &emsp;&emsp;Disahkan di Jakarta  
 &emsp;&emsp;pada tanggal 25 November 2016  
-&emsp;&emsp;PRESIDEN REPUBLIK INDONESIA,
+&emsp;&emsp;PRESIDEN REPUBLIK INDONESIA,  
 &emsp;&emsp;<br/>
 &emsp;&emsp;ttd.  
 &emsp;&emsp;<br/>
